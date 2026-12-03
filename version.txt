@@ -1,1 +1,1 @@
-2|6|https://ghproxy.net/https://github.com/111112335/version.txt/releases/download/v6/pet-latest.apk|
+2|1.0|https://gh-proxy.com/https://github.com/111112335/version.txt/releases/download/v1.0/pet-latest.apk|
