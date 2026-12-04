@@ -1,1 +1,1 @@
-5|1|https://gitee.com/zhuojsgsh/petres/releases/download/apk/pet-latest.apk|测试测试
+3|3.3.9||
