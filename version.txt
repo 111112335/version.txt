@@ -1,1 +1,1 @@
-3|3.3.9||
+6|1.9.1|https://gitee.com/zhuojsgsh/petres/releases/download/apk/pet-latest.apk|
